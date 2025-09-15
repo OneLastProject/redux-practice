@@ -54,7 +54,7 @@ const postPosts = async() => {
     }
   return (
     <div>
-        <h1>List Items</h1>
+        <h1>Here are the list Items</h1>
         <ul>
         {posts &&
             posts.map((post, index) => (
